@@ -27,6 +27,6 @@ export default async function handler(req, res) {
     return res.status(200).json(await escolhida.perguntar(pedido));
   } catch (e) {
     console.error('Falha ao chamar a IA:', e.codigo || e.name);
-    return res.status(e.codigo === 429 ? 429 : 502).json({ erro: 'falha ao chamar a IA' });
+    return res.status(e.codigo === 429 ? 429 : 502).json({ erro: 'falha ao chamar a IA', motivo: String(e.codigo || (e.name === 'TimeoutError' ? 'demorou' : 'sem conexão')) });
   }
 }

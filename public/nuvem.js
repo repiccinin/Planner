@@ -83,7 +83,7 @@ if (!window.claude) {
       body: JSON.stringify({ pedido, ia })
     });
     const corpo = await r.json().catch(() => ({}));
-    if (!r.ok) throw { code: r.status === 429 ? 'rate_limited' : r.status === 403 ? 'not_granted' : 'unavailable' };
+    if (!r.ok) throw { code: r.status === 429 ? 'rate_limited' : r.status === 403 ? 'not_granted' : 'unavailable', motivo: corpo.motivo || String(r.status) };
     return corpo;
   }
 
