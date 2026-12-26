@@ -94,6 +94,8 @@ if (!window.claude) {
       if (!usuario) return null;
       if (nome === 'db') return db;
       if (nome === 'user') return { id: async () => usuario.id };
+      // A IA pode ter sido configurada depois que a página abriu: confere de novo.
+      if (nome === 'sample' && !cfg.ias?.length) cfg.ias = await fetch('/api/config').then(r => r.json()).then(c => c.ias, () => null);
       if (nome === 'sample') return cfg.ias?.length ? Object.assign(perguntar, { ias: cfg.ias }) : null;
       return null;
     },
