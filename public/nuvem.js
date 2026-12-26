@@ -99,7 +99,7 @@ if (!window.claude) {
       if (nome === 'sample') return cfg.ias?.length ? Object.assign(perguntar, { ias: cfg.ias }) : null;
       return null;
     },
-    cursos: async (dados, signal) => (await chamar('/api/cursos', dados, signal)).cursos,
+    cursos: (dados, signal) => chamar('/api/cursos', dados, signal),
     sair: () => sb?.auth.signOut()
   };
 }

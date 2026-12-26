@@ -64,8 +64,9 @@ As dicas enviam hábitos, metas, agenda e valores do mês. Nunca coloque as chav
 
 Antes de pedir um plano de estudo, o planner procura cursos nos catálogos públicos da Alura e da DIO
 (se estiverem nas suas assinaturas; a DIO também entra como gratuita), do Microsoft Learn e do freeCodeCamp
-em português. A IA só escolhe um número dessa lista, então os links são sempre de páginas reais.
-Aula sem curso correspondente fica com "Procurar no Google". A busca também exige `EMAILS_PERMITIDOS`.
+em português. Se o tema for raro, a IA sugere outras páginas gratuitas e o servidor abre cada uma: só entra
+a que existe e cita o tema no título. A IA monta o plano escolhendo números dessa lista.
+Aula sem página confirmada aparece como "Nenhum curso confirmado", com "Procurar no Google". A busca também exige `EMAILS_PERMITIDOS`.
 
 ## 5. Homelab
 
