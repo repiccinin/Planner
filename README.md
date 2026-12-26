@@ -66,6 +66,8 @@ Antes de pedir um plano de estudo, o planner procura cursos nos catálogos públ
 (se estiverem nas suas assinaturas; a DIO também entra como gratuita), do Microsoft Learn e do freeCodeCamp
 em português. Se o tema for raro, a IA sugere outras páginas gratuitas e o servidor abre cada uma: só entra
 a que existe e cita o tema no título. A IA monta o plano escolhendo números dessa lista.
+A duração vem da própria plataforma (em artigos, é estimada pelo tamanho do texto). O planner divide os cursos
+longos pelos minutos por dia, junta os curtos e deixa de fora o que não couber nas semanas escolhidas.
 Aula sem página confirmada aparece como "Nenhum curso confirmado", com "Procurar no Google". A busca também exige `EMAILS_PERMITIDOS`.
 
 ## 5. Homelab
