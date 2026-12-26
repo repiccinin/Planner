@@ -1,6 +1,6 @@
 import { ias } from '../lib/ias.js';
 
-export const config = { maxDuration: 60 };
+export const config = { maxDuration: 120 };
 
 // Só responde a quem entrou no planner com um e-mail de EMAILS_PERMITIDOS.
 async function autorizado(req) {
