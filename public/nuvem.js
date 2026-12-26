@@ -23,8 +23,8 @@ if (!window.claude) {
   function entrar() {
     return new Promise(ok => {
       const d = document.createElement('div');
-      d.style.cssText = 'position:fixed;inset:0;z-index:20;background:#7a1040;display:grid;place-items:center;padding:20px;overflow:auto';
-      d.innerHTML = `<form style="background:var(--bg);color:var(--ink);padding:26px;border-radius:18px;width:min(380px,100%);display:grid;gap:14px">
+      d.style.cssText = 'position:fixed;inset:0;z-index:20;background:#173540;display:grid;place-items:center;padding:20px;overflow:auto';
+      d.innerHTML = `<form style="background:var(--panel);color:var(--ink);padding:26px;border-radius:18px;width:min(380px,100%);display:grid;gap:14px">
         <h1 style="font-size:32px">Planner 2027</h1>
         <label>E-mail<input id="login_email" type="email" autocomplete="username" required></label>
         <label>Senha<input id="login_senha" type="password" autocomplete="current-password" required></label>

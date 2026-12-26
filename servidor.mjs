@@ -8,7 +8,7 @@ import ia from './api/ia.js';
 
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), 'public');
 const rotas = { '/api/config': configuracao, '/api/ia': ia };
-const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
 
 http.createServer(async (req, res) => {
   res.status = c => { res.statusCode = c; return res; };
