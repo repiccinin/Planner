@@ -75,17 +75,18 @@ if (!window.claude) {
   };
   const db = { doc: () => ({ collection: c => ({ doc: id => documento(c, id), onSnapshot(fn) { ouvintes[c] = fn; buscar(c); } }) }) };
 
-  async function perguntar(pedido, { signal, ia } = {}) {
+  async function chamar(rota, dados, signal) {
     const { data } = await sb.auth.getSession();
-    const r = await fetch('/api/ia', {
+    const r = await fetch(rota, {
       method: 'POST', signal,
       headers: { 'content-type': 'application/json', authorization: 'Bearer ' + data.session?.access_token },
-      body: JSON.stringify({ pedido, ia })
+      body: JSON.stringify(dados)
     });
     const corpo = await r.json().catch(() => ({}));
     if (!r.ok) throw { code: r.status === 429 ? 'rate_limited' : r.status === 403 ? 'not_granted' : 'unavailable', motivo: corpo.motivo || String(r.status) };
     return corpo;
   }
+  const perguntar = (pedido, { signal, ia } = {}) => chamar('/api/ia', { pedido, ia }, signal);
 
   window.claude = {
     async use(nome) {
@@ -96,6 +97,7 @@ if (!window.claude) {
       if (nome === 'sample') return cfg.ias?.length ? Object.assign(perguntar, { ias: cfg.ias }) : null;
       return null;
     },
+    cursos: async (dados, signal) => (await chamar('/api/cursos', dados, signal)).cursos,
     sair: () => sb?.auth.signOut()
   };
 }

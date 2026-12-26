@@ -4,10 +4,11 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import configuracao from './api/config.js';
+import cursos from './api/cursos.js';
 import ia from './api/ia.js';
 
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), 'public');
-const rotas = { '/api/config': configuracao, '/api/ia': ia };
+const rotas = { '/api/config': configuracao, '/api/ia': ia, '/api/cursos': cursos };
 const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
 
 http.createServer(async (req, res) => {

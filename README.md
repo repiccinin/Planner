@@ -52,12 +52,20 @@ Para a resposta chegar direto, crie as variáveis na Vercel (ou no `.env`):
 | `EMAILS_PERMITIDOS` | Obrigatória: o seu e-mail de login. Só ele pode usar a IA |
 | `GEMINI_API_KEY` | Liga o Gemini. A chave é criada no Google AI Studio |
 | `ANTHROPIC_API_KEY` | Liga o Claude. Cobrada por uso, à parte da assinatura |
+| `YOUTUBE_API_KEY` | Opcional: inclui vídeos do YouTube nos planos de estudo (YouTube Data API v3) |
 | `IA_URL`, `IA_MODELO`, `IA_CHAVE`, `IA_NOME` | Liga outra IA compatível com `chat/completions` |
 
 Com mais de uma, escolha quem responde em **Do seu jeito**.
 
 No nível gratuito, o Google informa que usa o conteúdo enviado para melhorar os produtos dele; no pago, não.
 As dicas enviam hábitos, metas, agenda e valores do mês. Nunca coloque as chaves no GitHub.
+
+### Links das aulas
+
+Antes de pedir um plano de estudo, o planner procura cursos nos catálogos públicos da Alura e da DIO
+(se estiverem nas suas assinaturas; a DIO também entra como gratuita), do Microsoft Learn e do freeCodeCamp
+em português. A IA só escolhe um número dessa lista, então os links são sempre de páginas reais.
+Aula sem curso correspondente fica com "Procurar no Google". A busca também exige `EMAILS_PERMITIDOS`.
 
 ## 5. Homelab
 
