@@ -446,4 +446,3 @@ Os registros das funções ficam na Vercel, em **Logs**. No computador, aparecem
 - Se dois aparelhos mudarem o mesmo plano de estudo quase juntos, vale a última gravação.
 - A IA recebe só texto, sem imagens nem PDF.
 - Udemy, Coursera e outras plataformas não têm busca.
-- No topo da proposta de estudo, o número de aulas é contado antes da divisão dos cursos longos. A meta criada usa o número certo.
