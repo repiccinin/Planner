@@ -3,6 +3,11 @@
 Planner pessoal com hábitos, metas, agenda, dinheiro e revisão do mês.
 Feito em HTML, CSS e JavaScript, com dados no Supabase.
 
+- [Guia de uso](docs/GUIA.md): como usar cada tela.
+- [Documentação técnica](docs/TECNICA.md): como funciona, manutenção e solução de problemas.
+
+Abaixo, a instalação do zero.
+
 | Pasta | O que tem |
 |---|---|
 | `public/index.html` | As telas e a lógica do planner |
@@ -10,6 +15,7 @@ Feito em HTML, CSS e JavaScript, com dados no Supabase.
 | `supabase/schema.sql` | Tabela e regras de acesso |
 | `api/` | Configuração pública e chamada à IA |
 | `lib/ias.js` | Lista de IAs aceitas |
+| `docs/` | Guia de uso e documentação técnica |
 | `servidor.mjs` | Servidor para testar no computador ou usar no homelab |
 
 ## 1. Supabase
